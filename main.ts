@@ -1,3 +1,8 @@
+// Hollowbrook — entrypoint for the best-colony-sim-game-20261203-0200 contest entry.
+// It packages the Hollowbrook colony simulation (the static game/ folder) and writes
+// the contest dossier.json the judges read, using the vendored make.fun library.
+// Run it from this directory with:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
